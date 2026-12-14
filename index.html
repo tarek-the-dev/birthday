@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff4f8">
+  <meta name="description" content="Farida's birthday, her rules. Choose a treat or an Alexandria adventure for her 17th birthday.">
+  <title>Farida’s Wishworld — Seventeen, So Farida</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="site-shell" id="top">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Farida's Wishworld home"><span class="brand-mark">F<span>✳</span></span><span>FARIDA’S<br>WISHWORLD</span></a>
+      <span class="topbar-note"><i></i> BIRTHDAY GIRL: FARIDA <b>/</b> AGE 17</span>
+      <a class="topbar-link" href="#pick">PICK YOUR PRESENT <span>↓</span></a>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">✳ &nbsp; THE FARIDA BIRTHDAY EDITION &nbsp; ✳</p>
+        <h1>SEVENTEEN.<br><span class="lav">SO</span> <span class="pink-pop">FARIDA.</span></h1>
+        <p class="intro">A whole new level unlocked. Now choose your birthday <em>main-character</em> moment.</p>
+        <a class="hero-cta" href="#pick">LET’S PICK YOUR PRESENT <span>↓</span></a>
+        <p class="hero-note">✳ ✦ ✳ &nbsp; PICK A TREAT. PICK AN ALEXANDRIA PLAN. IT’S YOUR DAY.</p>
+      </div>
+      <div class="hero-art" aria-label="A pink birthday cake illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <span class="sticker age-sticker">17<small>AND<br>GLOWING</small></span>
+        <span class="sticker sparkle-sticker">✷</span><span class="sticker energy-sticker">B-DAY<br>ENERGY</span>
+        <span class="heart heart-a">♥</span><span class="heart heart-b">♥</span>
+        <div class="cake-scene"><div class="flame"></div><div class="candle"></div><div class="cake-topper">♡　♡　♡</div><div class="cake cake-upper"></div><div class="cake cake-lower"></div><div class="plate"></div></div>
+        <span class="art-caption">MADE OF <b>WISHES</b> ✳</span>
+      </div>
+      <span class="hero-index">01 <i></i> 17</span>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-line">BIRTHDAY GIRL PRIVILEGES <b>✳</b> ZERO BORING GIFTS <b>✳</b> MAIN CHARACTER ONLY <b>✳</b> FARIDA TURNS 17 <b>✳</b> BIRTHDAY GIRL PRIVILEGES <b>✳</b> ZERO BORING GIFTS <b>✳</b> MAIN CHARACTER ONLY <b>✳</b></div></div>
+
+    <section class="picker" id="pick">
+      <div class="section-head">
+        <div><p class="eyebrow dark">YOUR WISHES, YOUR RULES <span>✳</span></p><h2>OKAY, WHAT’S<br><span>THE VIBE?</span></h2></div>
+        <div class="aside"><span class="scribble">↙</span><p>Tap a card.<br>Claim your birthday treat.</p><button class="pill surprise" id="surprise">✦ &nbsp; Surprise me!</button><button class="pill sound" id="sound-toggle" type="button" aria-pressed="true">◖)) &nbsp; SOUND ON</button></div>
+      </div>
+
+      <section class="choice-group" id="treats">
+        <div class="group-head"><span class="group-icon">☕</span><div><h3>THE LITTLE TREATS</h3><p>Small thing, main-character feeling.</p></div><span class="group-count">01—04</span></div>
+        <div class="card-grid" id="treat-grid"></div>
+      </section>
+      <section class="choice-group outing-group" id="outings">
+        <div class="group-head"><span class="group-icon lilac-icon">⌖</span><div><h3>THE “LET’S GO OUT” PLANS</h3><p>Alexandria edition. Sea air, pretty views, birthday rules.</p></div><span class="group-count">05—10</span></div>
+        <div class="card-grid outing-grid" id="outing-grid"></div>
+      </section>
+    </section>
+
+    <section class="receipt" aria-live="polite">
+      <div class="receipt-copy">
+        <p class="eyebrow dark">THE OFFICIAL WISH TICKET</p>
+        <h2 id="receipt-title">YOUR WISH<br><span>GOES HERE.</span></h2>
+        <p class="receipt-description" id="receipt-description">Choose a card up there and your birthday wish will appear right here.</p>
+        <label for="wish-note">ADD A NOTE FOR THE BIRTHDAY FAIRY <span>(OPTIONAL)</span></label>
+        <textarea id="wish-note" maxlength="240" placeholder="Maybe a date? A flavor? Your extremely important terms?"></textarea>
+        <div class="receipt-actions"><a class="send-button disabled" id="send-wish" href="#" aria-disabled="true">✉ &nbsp; PICK A WISH FIRST &nbsp; ↗</a><button class="copy-button" id="copy-wish" type="button" hidden>▢ &nbsp; COPY WISH</button></div>
+        <p class="handoff" id="handoff" role="status" hidden>✓ WhatsApp should open with your wish addressed to Tarek. Just tap Send!</p>
+        <p class="email-note">WhatsApp opens a ready-to-send message to Tarek. Nothing is delivered until you press Send.</p>
+      </div>
+      <div class="ticket-art" aria-hidden="true"><div class="ticket-shadow"></div><div class="ticket"><div class="ticket-top"><span>FARIDA’S BIRTHDAY</span><span>№ 017</span></div><div class="ticket-heart">♡</div><div class="ticket-words">ONE<br>WISH<br><i>UNLOCKED</i></div><div class="ticket-seal">17</div><div class="ticket-bottom"><span>VALID FOR ONE<br>VERY HAPPY FARIDA</span><b>✳ ✦ ✳</b></div></div><span class="ticket-sticker">100%<small>ICONIC</small></span></div>
+    </section>
+
+    <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">F<span>✳</span></span><span>FARIDA’S<br>WISHWORLD</span></a><p>Made with an unreasonable amount of love ♡ for Farida’s 17th.</p><a class="back-top" href="#top">BACK TO THE TOP ↑</a></footer>
+    <audio id="wish-chime" src="farida-wish-chime.mp3" preload="none"></audio>
+  </main>
+</body>
+</html>
